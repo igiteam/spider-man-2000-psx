@@ -19,6 +19,8 @@ Spider-Man is a 2000 action-adventure game based on the Marvel Comics character 
 
 [![Spider-Man 2000](https://raw.githubusercontent.com/igiteam/spider-man-2000-animated-series/refs/heads/master/spider-man-2000.jpeg)](https://raw.githubusercontent.com/igiteam/spider-man-2000-animated-series/refs/heads/master/spider-man-2000.jpeg)
 
+[![Spider-Man 1994 Animated Series Realistic Actors](https://img.youtube.com/vi/40mBl4bgYN8/hqdefault.jpg)](https://ytembedxyz.netlify.app/?NDBtQmw0YmdZTjg)
+
 ## WS11WineCX20.0.4 (MacOSX Big Sur 32bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
 
